@@ -1,0 +1,10 @@
+path: datasets
+
+train: images/train
+val: images/val
+
+names:
+  0: pancard_number
+  1: name
+  2: father_name
+  3: dob
